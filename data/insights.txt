@@ -1,0 +1,38 @@
+Top Categories by Product Count:
+main_category
+Electronics              526
+Computers&Accessories    451
+Home&Kitchen             448
+OfficeProducts            31
+MusicalInstruments         2
+HomeImprovement            2
+Toys&Games                 1
+Car&Motorbike              1
+Health&PersonalCare        1
+Name: count, dtype: int64
+
+Average Discount % by Category:
+main_category
+HomeImprovement          57.500000
+Computers&Accessories    53.920177
+Health&PersonalCare      53.000000
+Electronics              50.828897
+MusicalInstruments       46.000000
+Car&Motorbike            42.000000
+Home&Kitchen             40.120536
+OfficeProducts           12.354839
+Toys&Games                0.000000
+Name: discount_percentage, dtype: float64
+
+Top Rated Products (>=4.5 stars & 500+ reviews):
+                                          product_name  rating  rating_count
+20   Duracell USB Lightning Apple Certified (Mfi) B...     4.5         815.0
+30   AmazonBasics USB 2.0 - A-Male to A-Female Exte...     4.5       74976.0
+40   AmazonBasics USB 2.0 Cable - A-Male to B-Male ...     4.5      107687.0
+98   TP-Link UE300 USB 3.0 to RJ45 Gigabit Ethernet...     4.5       22420.0
+114  Cotbolt Silicone Protective Case Cover for LG ...     4.5         505.0
+137  10k 8k 4k HDMI Cable, Certified 48Gbps 1ms Ult...     4.6        3664.0
+146  AmazonBasics New Release Nylon USB-A to Lightn...     4.5        5492.0
+164  Belkin USB C to USB-C Fast Charging Type C Cab...     4.5         577.0
+212  AmazonBasics USB 2.0 Extension Cable for Perso...     4.5       74977.0
+249  Sony Bravia 164 cm (65 inches) 4K Ultra HD Sma...     4.7        5935.0
